@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.33 - 2026-12-16
+
+- Updated bundled `aria2-next` sidecars to 3.1.5 (arm64 and x86_64).
+
 ## 0.2.32 - 2026-12-07
 
 - Updated bundled `aria2-next` sidecars to 3.1.4 (arm64 and x86_64).
