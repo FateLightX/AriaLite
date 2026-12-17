@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.34 - 2026-12-18
 
 - Renamed bundled `aria2-next` sidecar resources to remove the legacy Motrix prefix.
 
