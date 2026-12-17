@@ -20,12 +20,12 @@ scripts/package_app.sh
 echo "== binary layout =="
 lipo -info "$APP_DIR/Contents/MacOS/AriaLite"
 file \
-    "$APP_DIR/Contents/Resources/motrix-next-engine-aarch64-apple-darwin" \
-    "$APP_DIR/Contents/Resources/motrix-next-engine-x86_64-apple-darwin"
-printf 'df0b332608e27d998bc0b4be3dbd1e41d62cd141d4a446d24ccd156e39e94bca  %s\n' "$APP_DIR/Contents/Resources/motrix-next-engine-aarch64-apple-darwin" | shasum -a 256 -c -
-printf '7a485afb828acdf2f5f71c01ece36438ca3ed9b9107e30ad279a4ce94171a4c4  %s\n' "$APP_DIR/Contents/Resources/motrix-next-engine-x86_64-apple-darwin" | shasum -a 256 -c -
-test -x "$APP_DIR/Contents/Resources/motrix-next-engine-aarch64-apple-darwin"
-test -x "$APP_DIR/Contents/Resources/motrix-next-engine-x86_64-apple-darwin"
+    "$APP_DIR/Contents/Resources/aria2-next-aarch64-apple-darwin" \
+    "$APP_DIR/Contents/Resources/aria2-next-x86_64-apple-darwin"
+printf 'df0b332608e27d998bc0b4be3dbd1e41d62cd141d4a446d24ccd156e39e94bca  %s\n' "$APP_DIR/Contents/Resources/aria2-next-aarch64-apple-darwin" | shasum -a 256 -c -
+printf '7a485afb828acdf2f5f71c01ece36438ca3ed9b9107e30ad279a4ce94171a4c4  %s\n' "$APP_DIR/Contents/Resources/aria2-next-x86_64-apple-darwin" | shasum -a 256 -c -
+test -x "$APP_DIR/Contents/Resources/aria2-next-aarch64-apple-darwin"
+test -x "$APP_DIR/Contents/Resources/aria2-next-x86_64-apple-darwin"
 test -f "$APP_DIR/Contents/Resources/AppIcon.icns"
 test -f "$APP_DIR/Contents/Resources/aria2.conf"
 test -f "$APP_DIR/Contents/Resources/THIRD_PARTY_NOTICES.md"

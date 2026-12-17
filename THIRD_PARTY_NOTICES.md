@@ -4,8 +4,8 @@
 
 AriaLite bundles prebuilt `aria2-next` executables as separate local download-engine components:
 
-- `Sources/AriaLite/Resources/motrix-next-engine-aarch64-apple-darwin`
-- `Sources/AriaLite/Resources/motrix-next-engine-x86_64-apple-darwin`
+- `Sources/AriaLite/Resources/aria2-next-aarch64-apple-darwin`
+- `Sources/AriaLite/Resources/aria2-next-x86_64-apple-darwin`
 
 Upstream project: <https://github.com/AnInsomniacy/aria2-next><br>
 Upstream release: <https://github.com/AnInsomniacy/aria2-next/releases/tag/v3.1.5><br>

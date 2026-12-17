@@ -6,8 +6,8 @@ AriaLite ships `aria2-next 3.1.5` for arm64 and x86_64. Source URLs, licenses, a
 
 | Architecture | Resource |
 | --- | --- |
-| arm64 | `Sources/AriaLite/Resources/motrix-next-engine-aarch64-apple-darwin` |
-| x86_64 | `Sources/AriaLite/Resources/motrix-next-engine-x86_64-apple-darwin` |
+| arm64 | `Sources/AriaLite/Resources/aria2-next-aarch64-apple-darwin` |
+| x86_64 | `Sources/AriaLite/Resources/aria2-next-x86_64-apple-darwin` |
 
 `EngineManager` selects the current architecture’s bundled binary, then falls back to system `aria2c` / `aria2-next` paths. For `swift run`, resources also resolve through `Bundle.module`.
 

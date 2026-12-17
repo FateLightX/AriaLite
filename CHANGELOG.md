@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Renamed bundled `aria2-next` sidecar resources to remove the legacy Motrix prefix.
+
 ## 0.2.33 - 2026-12-16
 
 - Updated bundled `aria2-next` sidecars to 3.1.5 (arm64 and x86_64).
